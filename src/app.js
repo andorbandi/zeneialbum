@@ -1,3 +1,13 @@
+/*
+* File: app.js
+* Author: Szép Andor
+* Copyright: 2026, Szép Andor
+* Group: Szoft IN
+* Date: 2026-05-06
+* Github: https://github.com/andorbandi/
+* Licenc: MIT
+*/
+
 import * as bootstrap from 'bootstrap'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import './style.css'
