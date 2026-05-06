@@ -31,10 +31,6 @@ const doc = {
 function render(elemek) {
     var rows = '';
     for(const elem of elemek) {
-        var text = '';
-        if(elem.hossz > 50) {
-            text = 'Dupla Album';
-        }
         var row = `
             <tr>
                 <td>${elem.eloado}</td>
@@ -60,12 +56,6 @@ function getDuplaAlbumText(elem) {
 };
 
 function renderCountedValue(elemek) {
-    let count = 0;
-    for(let elem of elemek) {
-        if(elem.hossz > 50) {
-            count++;
-        }
-    }
     let msg = 'Hossz összesen: '
     let osszesHossz = 0;
     for(let elem of elemek) {
